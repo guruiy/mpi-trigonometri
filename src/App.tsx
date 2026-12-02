@@ -409,7 +409,7 @@ export default function App() {
                 <div className="relative h-full min-h-[260px] rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-900">
                   {!heroImgFailed ? (
                     <img
-                      src="/src/assets/images/hero_trigonometry_blueprint_1796217358788.jpg"
+                      src={`${import.meta.env.BASE_URL}src/assets/images/hero_trigonometry_blueprint_1796217358788.jpg`}
                       alt="Ilustrasi cetak biru segitiga siku-siku dan pengukuran sudut elevasi halaman sekolah"
                       referrerPolicy="no-referrer"
                       onError={() => setHeroImgFailed(true)}

@@ -117,9 +117,9 @@ export const CurriculumAndGuideView: React.FC = () => {
             Panduan Publikasi Statis (GitHub Pages) & Checklist Kualitas
           </div>
           <div className="rounded-xl bg-slate-950 text-slate-100 p-3.5 font-mono text-[11px] space-y-1">
-            <div>npm install</div>
-            <div>npm run build # menghasilkan folder dist/ statis</div>
-            <div># Untuk GitHub Pages subfolder: set base: &apos;/nama-repo/&apos; di vite.config.ts</div>
+            <div># Workflow otomatis tersedia di .github/workflows/deploy.yml</div>
+            <div># Di GitHub: Settings → Pages → Source: GitHub Actions</div>
+            <div>VITE_BASE_PATH=/nama-repo npm run build</div>
           </div>
           <div className="text-xs font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-1.5 pt-1">
             <CheckSquare className="w-4 h-4 text-emerald-600" />
