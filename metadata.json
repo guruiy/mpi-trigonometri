@@ -1,0 +1,8 @@
+{
+  "name": "MPI Trigonometri Kelas X",
+  "description": "Multimedia Pembelajaran Interaktif Matematika Fase E (Kelas X) tentang Perbandingan Trigonometri dan Pemanfaatannya untuk SMA Negeri 1 Pagerbarang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
